@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10121a">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem("portfolio-theme") || "dark";
+    } catch (e) {}
+  </script>
+  <meta name="description" content="Portofolio Jhevo Mahija — Mahasiswa Teknik Informatika.">
+  <title>Jhevo Mahija — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=4">
+</head>
+
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Jhevo Mahija home">
+        <span class="brand-mark">J.</span>
+        <span>JHEVO MAHIJA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#about" data-i18n="navAbout">Tentang</a>
+        <a href="#skills" data-i18n="navSkills">Keahlian</a>
+        <a href="#projects" data-i18n="navProjects">Proyek</a>
+        <a href="#certificates" data-i18n="navCertificates">Sertifikat</a>
+        <a href="#journey" data-i18n="navJourney">Perjalanan</a>
+        <a href="#contact" data-i18n="navContact">Kontak</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="lang-switch" id="themeSwitch" type="button" aria-label="Ganti tema">☼</button>
+        <button class="lang-switch" id="langSwitch" type="button" aria-label="Ganti ke Bahasa Inggris">EN</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            <span data-i18n="eyebrow">PORTOFOLIO PRIBADI</span>
+          </div>
+
+          <p class="hero-greeting" data-i18n="greeting">Halo, saya</p>
+
+          <h1>Jhevo<br><span>Mahija.</span></h1>
+
+          <p class="hero-role">
+            <span data-i18n="role">Mahasiswa Teknik Informatika</span>
+            <span>·</span>
+            <span data-i18n="role2">Web Developer</span>
+          </p>
+
+          <p class="hero-intro" data-i18n="heroIntro">
+            Saya tertarik dengan pengembangan web dan teknologi. Saya senang mempelajari hal baru, mengeksplorasi ide, dan mengubahnya menjadi sesuatu yang bisa digunakan.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              <span data-i18n="viewProjects">Lihat Proyek</span>
+              <span>↗</span>
+            </a>
+
+            <a class="button button-quiet" href="#contact" data-i18n="contactMe">
+              Hubungi Saya
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <span>BASED IN</span>
+            <strong>Malang, Indonesia</strong>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <div class="portrait-placeholder">
+              <span>JM.</span>
+              <small>YOUR PHOTO HERE</small>
+            </div>
+
+            <img
+              src="{{ url_for('static', filename='images/profil.jpg') }}"
+              alt="Foto Jhevo Mahija"
+              onerror="this.style.display='none'"
+            >
+
+            <div class="portrait-label">
+              <span>JHEVO MAHIJA</span>
+              <small>INFORMATICS STUDENT</small>
+            </div>
+          </div>
+
+          <div class="floating-note">
+            <span>✳</span>
+            <span data-i18n="floatingNote">Selalu belajar hal baru</span>
+          </div>
+
+          <div class="visual-index">01 / 06</div>
+        </div>
+
+        <!-- <a class="scroll-cue" href="#about"><span>↓</span><span data-i18n="scroll">GULIR UNTUK MENJELAJAH</span></a> -->
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about-section section-wrap" id="about">
+        <div class="section-kicker">
+          <span>01 — ABOUT</span>
+          <span data-i18n="aboutKicker">SEDIKIT TENTANG SAYA</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-intro">
+            <span class="about-kicker">HAL YANG SAYA SUKAI</span>
+
+            <div class="about-rotator">
+              <span>Mencoba Hal Baru</span>
+              <span>Mengeksplorasi Ide</span>
+              <span>Membangun Proyek</span>
+            </div>
+
+            <p class="about-caption">
+              Terus belajar, mencoba hal baru, dan mengembangkan ide menjadi sesuatu yang nyata.
+            </p>
+          </div>
+
+          <div class="about-body">
+            <p data-i18n="aboutP1">
+              Saya Jhevo Mahija Gilly Alethea, mahasiswa Teknik Informatika yang memiliki ketertarikan pada pengembangan website dan teknologi. Saya menikmati proses belajar, mencoba pendekatan baru, dan memahami bagaimana sebuah sistem bekerja.
+            </p>
+
+            <p data-i18n="aboutP2">
+              Saat ini saya terus mengembangkan kemampuan di bidang frontend dan backend melalui proyek pribadi maupun proyek pembelajaran. Bagi saya, setiap proyek adalah kesempatan untuk memahami hal baru dan berkembang.
+            </p>
+
+            <div class="about-signature">
+              Jhevo Mahija
+              <span>— Mahasiswa Teknik Informatika</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-highlights" aria-label="Informasi singkat tentang Jhevo">
+          <article class="about-card about-card-education">
+            <div class="about-card-top">
+              <span class="about-card-icon">01</span>
+              <span class="about-card-label" data-i18n="aboutEducationLabel">PENDIDIKAN</span>
+            </div>
+
+            <div class="about-card-content">
+              <span class="about-card-overline" data-i18n="aboutCurrent">SAAT INI</span>
+              <h3 data-i18n="aboutCollege">Teknik Informatika</h3>
+              <p data-i18n="aboutCollegeDesc">Mahasiswa Teknik Informatika · 2026</p>
+
+              <div class="about-card-divider"></div>
+
+              <span class="about-card-overline" data-i18n="aboutPrevious">SEBELUMNYA</span>
+              <h4>SMK Negeri 8 Malang</h4>
+              <p data-i18n="aboutVocational">Rekayasa Perangkat Lunak (RPL) · 2023–2026</p>
+            </div>
+          </article>
+
+          <article class="about-card">
+            <div class="about-card-top">
+              <span class="about-card-icon">02</span>
+              <span class="about-card-label" data-i18n="aboutLocationLabel">LOKASI</span>
+            </div>
+
+            <div class="about-card-content">
+              <span class="about-card-overline" data-i18n="aboutBased">BERDOMISILI DI</span>
+              <h3>Pakis, Malang</h3>
+              <p>Jawa Timur, Indonesia</p>
+
+              <div class="about-card-foot">
+                <span class="about-location-pin"></span>
+                <span data-i18n="aboutLocationNote">Area tempat saya tinggal dan belajar</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="about-card">
+            <div class="about-card-top">
+              <span class="about-card-icon">03</span>
+              <span class="about-card-label" data-i18n="aboutFocusLabel">MINAT &amp; FOKUS</span>
+            </div>
+
+            <div class="about-card-content">
+              <span class="about-card-overline" data-i18n="aboutInterested">BIDANG YANG SAYA MINATI</span>
+
+              <div class="about-interest-list">
+                <span>Web Development</span>
+                <span>Software Development</span>
+                <span>Technology</span>
+              </div>
+
+              <div class="about-card-divider"></div>
+
+              <span class="about-card-overline" data-i18n="aboutCurrentlyLearning">SEDANG SAYA PELAJARI</span>
+              <p data-i18n="aboutLearningDesc">
+                Memperdalam fundamental frontend, backend, dan pengembangan aplikasi.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills-section section-wrap" id="skills">
+        <div class="section-kicker">
+          <span>02 — EXPERTISE</span>
+          <span data-i18n="skillsKicker">YANG SEDANG SAYA PELAJARI</span>
+        </div>
+
+        <div class="section-heading">
+          <h2 data-i18n="skillsTitle">Tools &amp; teknologi.</h2>
+          <p data-i18n="skillsIntro">
+            Beberapa teknologi yang pernah saya gunakan dalam proses belajar dan mengembangkan proyek.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- FRONTEND -->
+          <article class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="13" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+
+            <h3>Frontend</h3>
+
+            <div class="skill-tags">
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/html5.svg') }}" alt=""></i>
+                HTML
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/css3.svg') }}" alt=""></i>
+                CSS
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/javascript.svg') }}" alt=""></i>
+                JavaScript
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/react.svg') }}" alt=""></i>
+                React
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/bootstrap.svg') }}" alt=""></i>
+                Bootstrap
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/tailwindcss.svg') }}" alt=""></i>
+                Tailwind CSS
+              </span>
+            </div>
+          </article>
+
+          <!-- BACKEND -->
+          <article class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="7" rx="2"/>
+                <rect x="3" y="13" width="18" height="7" rx="2"/>
+                <path d="M7 7.5h.01M7 16.5h.01"/>
+              </svg>
+            </div>
+
+            <h3>Backend</h3>
+
+            <div class="skill-tags">
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/php.svg') }}" alt=""></i>
+                PHP
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/laravel.svg') }}" alt=""></i>
+                Laravel
+              </span>
+
+              <span>
+                <i class="tech line">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13 5l-2 14"/>
+                  </svg>
+                </i>
+                REST API
+              </span>
+            </div>
+          </article>
+
+          <!-- DATABASE -->
+          <article class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>
+              </svg>
+            </div>
+
+            <h3>Database</h3>
+
+            <div class="skill-tags">
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/mysql.svg') }}" alt=""></i>
+                MySQL
+              </span>
+
+              <span>
+                <i class="tech line">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <ellipse cx="12" cy="5" rx="8" ry="3"/>
+                    <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>
+                  </svg>
+                </i>
+                SQL
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/sqlite.svg') }}" alt=""></i>
+                SQLite
+              </span>
+
+              <span>
+                <i class="tech">
+                  <img src="{{ url_for('static', filename='images/tech/postgresql.svg') }}" alt="">
+                </i>
+                PostgreSQL
+              </span>
+            </div>
+          </article>
+
+          <!-- TOOLS -->
+          <article class="skill-card">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14.5 6.5a4 4 0 0 0 5 5L10 21a2.1 2.1 0 0 1-3-3l9.500-9.500M14.500 6.500a4 4 0 0 1 5-3l-3 3 1 3 3 1 1-1"/>
+              </svg>
+            </div>
+
+            <h3>Tools</h3>
+
+            <div class="skill-tags">
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/git.svg') }}" alt=""></i>
+                Git
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/github.svg') }}" alt=""></i>
+                GitHub
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/vscode.svg') }}" alt=""></i>
+                VS Code
+              </span>
+
+              <span>
+                <i class="tech"><img src="{{ url_for('static', filename='images/tech/vite.svg') }}" alt=""></i>
+                Vite
+              </span>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="projects-section section-wrap" id="projects">
+        <div class="section-kicker">
+          <span>03 — SELECTED WORKS</span>
+          <span data-i18n="projectsKicker">PROYEK PILIHAN</span>
+        </div>
+
+        <div class="section-heading project-heading">
+          <h2 data-i18n="projectsTitle">Beberapa hal yang pernah saya buat.</h2>
+          <p data-i18n="projectsIntro">
+            Kumpulan proyek pembelajaran dan eksplorasi yang menjadi bagian dari proses saya mengenal dunia pengembangan web.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card">
+            <div class="project-visual project-admin">
+              <img
+                src="{{ url_for('static', filename='images/project/neuralops.png') }}"
+                alt="Tampilan dashboard Neural Ops"
+                loading="lazy"
+              >
+              <span class="project-number">01</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROYEK BERSAMA</span>
+                <span>DALAM PENGEMBANGAN</span>
+              </div>
+
+              <h3>System Admin Local</h3>
+              <p>Platform manajemen operasional bisnis berbasis web yang mengintegrasikan pengelolaan inventaris, transaksi, keuangan, dan administrasi pengguna dalam satu sistem. Dilengkapi sistem hak akses berdasarkan peran untuk mendukung pengelolaan operasional yang lebih terstruktur.</p>
+
+              <div class="project-stack">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>Vite</span>
+                <span>PostgreSQL</span>
+                <span>Supabase</span>
+              </div>
+
+              <div class="project-note">Proyek Pribadi</div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-admin">
+              <img
+                src="{{ url_for('static', filename='images/project/sistemparkir.png') }}"
+                alt="Tampilan dashboard Neural Ops"
+                loading="lazy"
+              >
+              <span class="project-number">02</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROYEK AKADEMIK</span>
+                <span>SELESAI</span>
+              </div>
+
+              <h3>Sistem Manajemen Parkir</h3>
+              <p>Sistem manajemen parkir berbasis web yang dikembangkan untuk mengelola operasional parkir, memantau aktivitas kendaraan, serta mempermudah proses transaksi melalui satu platform administrasi terintegrasi.</p>
+
+              <div class="project-stack">
+                <span>PHP</span>
+                <span>Laravel</span>
+                <span>MySQL</span>
+                <span>javaScript</span>
+                <span>MySQL</span>
+                <span>Tailwind CSS</span>
+              </div>
+
+              <div class="project-note">Proyek Akademik</div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-admin">
+              <img
+                src="{{ url_for('static', filename='images/project/furnistore.png') }}"
+                alt="Tampilan dashboard Neural Ops"
+                loading="lazy"
+              >
+              <span class="project-number">03</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROYEK AKADEMIK</span>
+                <span>SELESAI</span>
+              </div>
+
+              <h3>FurniStore</h3>
+              <p>Sistem manajemen toko furnitur berbasis web yang dikembangkan untuk mempermudah pengelolaan produk, pemantauan stok barang, serta proses transaksi penjualan melalui antarmuka kasir yang terintegrasi.</p>
+
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Bootstrap</span>
+              </div>
+
+              <div class="project-note">Proyek Akademik</div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-admin">
+              <img
+                src="{{ url_for('static', filename='images/project/banksampah.png') }}"
+                alt="Tampilan dashboard Neural Ops"
+                loading="lazy"
+              >
+              <span class="project-number">04</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROYEK AKADEMIK</span>
+                <span>SELESAI</span>
+              </div>
+
+              <h3>Bank Sampah</h3>
+              <p>Website informasi dan transaksi bank sampah yang dikembangkan untuk membantu pengguna mengenali berbagai jenis sampah yang dapat didaur ulang, mengetahui daftar harga, serta menghitung estimasi nilai transaksi melalui fitur interaktif.</p>
+
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Google Apps Script</span>
+                <span>Bootstrap</span>
+              </div>
+
+              <div class="project-note">Proyek Akademik</div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-visual project-admin">
+              <img
+                src="{{ url_for('static', filename='images/project/rentcar.png') }}"
+                alt="Tampilan dashboard Neural Ops"
+                loading="lazy"
+              >
+              <span class="project-number">05</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>PROYEK AKADEMIK</span>
+                <span>SELESAI</span>
+              </div>
+
+              <h3>Sewa Mobil</h3>
+              <p>Website penyewaan mobil yang dikembangkan untuk memudahkan pengguna menjelajahi pilihan kendaraan, mengajukan permintaan penyewaan, serta memperkirakan biaya rental melalui formulir pemesanan interaktif.</p>
+
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-note">Proyek Akademik</div>
+            </div>
+          </article>
+        </div>
+        <div class="projects-pagination">
+          <button type="button" id="projectsPrev" aria-label="Project sebelumnya" disabled>
+            ←
+          </button>
+
+          <span id="projectsPage">01 / 01</span>
+
+          <button type="button" id="projectsNext" aria-label="Project berikutnya">
+            →
+          </button>
+        </div>
+
+        <p class="project-note" data-i18n="projectNote">
+          * Beberapa proyek merupakan proyek pembelajaran dan masih dapat dikembangkan lebih lanjut.
+        </p>
+      </section>
+
+      <!-- CERTIFICATES -->
+      <section class="certificates-section section-wrap" id="certificates">
+        <div class="section-kicker">
+          <span>04 — CREDENTIALS</span>
+          <span data-i18n="certificatesKicker">SERTIFIKAT &amp; PENCAPAIAN</span>
+        </div>
+
+        <div class="section-heading">
+          <h2 data-i18n="certificatesTitle">Sertifikat dan pencapaian.</h2>
+          <p data-i18n="certificatesIntro">
+            Dokumentasi pelatihan, pembelajaran, dan pencapaian yang saya peroleh.
+          </p>
+        </div>
+
+        <div class="certificates-grid" id="certificatesGrid">
+          <article class="project-card certificate-card">
+            <div class="project-visual">
+              <img
+                src="{{ url_for('static', filename='images/certificate/uji level.jpeg') }}"
+                alt="Sertifikat Web Development"
+              >
+              <span class="project-number">01</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>SERTIFIKAT</span>
+                <span>Oktober 2023</span>
+              </div>
+
+              <h3>Algoritma & Flowchart Desain</h3>
+              <p>Sertifikat Uji Level.</p>
+
+              <div class="project-stack">
+                <span>Algoritma</span>
+                <span>Flowchart</span>
+                <span>Logika pemrograman</span>
+              </div>
+
+              <div class="project-note">SMKN 8 Malang</div>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card">
+            <div class="project-visual">
+              <img
+                src="{{ url_for('static', filename='images/certificate/PengembanganWebsite.jpg') }}"
+                alt="Sertifikat Web Development"
+              >
+              <span class="project-number">02</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>SERTIFIKAT</span>
+                <span>November 2024</span>
+              </div>
+
+              <h3>Pengembangan Website</h3>
+              <p>Sertifikat pelatihan Pengembangan Website.</p>
+
+              <div class="project-stack">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+
+              <div class="project-note">PLAY IT</div>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card">
+            <div class="project-visual">
+              <img
+                src="{{ url_for('static', filename='images/certificate/pkl serti.jpeg') }}"
+                alt="Sertifikat Web Development"
+              >
+              <span class="project-number">03</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>SERTIFIKAT</span>
+                <span>Oktober 2025</span>
+              </div>
+
+              <h3>Digital Marketing</h3>
+              <p>Sertifikat program magang DIGITAL MARKETING.</p>
+
+              <div class="project-stack">
+                <span>Content</span>
+                <span>Creation</span>
+                <span>Social Media</span>
+                <span>Digital Marketing</span>
+              </div>
+
+              <div class="project-note">CV Inbis Maninjau</div>
+            </div>
+          </article>
+
+          <article class="project-card certificate-card">
+            <div class="project-visual">
+              <img
+                src="{{ url_for('static', filename='images/certificate/ukk serti.jpeg') }}"
+                alt="Sertifikat Web Development"
+              >
+              <span class="project-number">04</span>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span>SERTIFIKAT</span>
+                <span>Maret 2026</span>
+              </div>
+
+              <h3>Pengembangan Sistem Parkir.</h3>
+              <p>Sertifikat Uji Kompetensi Keahlian (UKK).</p>
+
+              <div class="project-stack">
+                <span>Laravel</span>
+                <span>Breeze</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+
+              <div class="project-note">Rakryan</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section class="journey-section section-wrap" id="journey">
+        <div class="section-kicker">
+          <span>05 — JOURNEY</span>
+          <span data-i18n="journeyKicker">PERJALANAN SINGKAT</span>
+        </div>
+
+        <div class="section-heading">
+          <h2 data-i18n="journeyTitle">Terus belajar dan berkembang.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <span class="timeline-label">2026 — PRESENT</span>
+            <h3 data-i18n="journey1Title">STMIK MIT</h3>
+            <p data-i18n="journey1Desc">
+              Memulai perjalanan perkuliahan di bidang Teknik Informatika dan memperdalam dasar pemrograman, sistem, serta pengembangan aplikasi.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <span class="timeline-label">INTERNSHIP | Juni - Oktober 2025</span>
+            <h3 data-i18n="journey3Title">Digital Marketing Intern — INBIS Maninjau</h3>
+            <p data-i18n="journey3Desc">
+              Mendapat pengalaman membuat konten digital, mengelola media sosial, membuat landing page sederhana, serta membantu analisis penjualan.
+            </p>
+
+            <ul class="internship-list">
+              <li>Pembuatan dan pengelolaan konten TikTok</li>
+              <li>Editing foto dan video produk</li>
+              <li>Penulisan caption</li>
+              <li>Pembuatan landing page sederhana</li>
+              <li>Analisis penjualan dan kegiatan operasional</li>
+            </ul>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <span class="timeline-label">PROJECT-BASED LEARNING</span>
+            <h3 data-i18n="journey2Title">Eksplorasi Web Development</h3>
+            <p data-i18n="journey2Desc">
+              Mempelajari pengembangan website melalui proyek menggunakan HTML, CSS, JavaScript, PHP, Laravel, dan database MySQL.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-dot"></span>
+            <span class="timeline-label">2023 — 2026</span>
+            <h3>Vocational High School</h3>
+            <p>SMK Negeri 8 Malang — Rekayasa Perangkat Lunak (RPL).</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section" id="contact">
+        <div class="contact-inner section-wrap">
+          <div class="section-kicker">
+            <span>06 — CONTACT</span>
+            <span data-i18n="contactKicker">MARI TERHUBUNG</span>
+          </div>
+
+          <div class="contact-layout">
+            <!-- LEFT: INTRO & SOCIALS -->
+            <div class="contact-left">
+              <div class="contact-heading">
+                <h2 data-i18n="contactTitle">
+                  Punya ide atau ingin berdiskusi?
+                </h2>
+
+                <p data-i18n="contactIntro">
+                  Saya terbuka untuk bertukar ide, belajar bersama,
+                  dan kesempatan kolaborasi yang relevan.
+                </p>
+              </div>
+
+              <div class="contact-details">
+                <a href="mailto:jhevomahijaa@gmail.com" class="contact-detail">
+                  <span class="contact-detail-icon">✉</span>
+                  <span>
+                    <small>Email</small>
+                    <strong>jhevomahijaa@gmail.com</strong>
+                  </span>
+                </a>
+
+                <a
+                  href="https://github.com/Jhevo11"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-detail"
+                >
+                  <span class="contact-detail-icon">⌘</span>
+                  <span>
+                    <small>GitHub</small>
+                    <strong>github.com/Jhevo11</strong>
+                  </span>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/jhevo-mahija/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-detail"
+                >
+                  <span class="contact-detail-icon">in</span>
+                  <span>
+                    <small>LinkedIn</small>
+                    <strong>linkedin.com/in/jhevo-mahija</strong>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <!-- RIGHT: CONTACT FORM -->
+            <div class="contact-form-panel">
+              <h3 data-i18n="formTitle">Kirim Pesan</h3>
+
+              <form
+                class="contact-form"
+                id="contactForm"
+                method="POST"
+              >
+                <input
+                  type="hidden"
+                  name="access_key"
+                  value="4e4f9b93-23e4-455e-abe0-95cd7907e884"
+                >
+
+                <input
+                  type="hidden"
+                  name="from_name"
+                  value="Portfolio Website"
+                >
+
+                <!-- Field Nama, Email, Subjek, Pesan, dan tombol tetap seperti sebelumnya -->
+
+                <!-- Konfigurasi FormSubmit -->
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="Pesan Baru dari Portfolio"
+                >
+
+                <input
+                  type="hidden"
+                  name="_template"
+                  value="table"
+                >
+
+                <input
+                  type="hidden"
+                  name="_captcha"
+                  value="true"
+                >
+
+                <!-- Nama -->
+                <label for="contactName" data-i18n="formName">
+                  Nama
+                </label>
+
+                <input
+                  type="text"
+                  id="contactName"
+                  name="name"
+                  maxlength="100"
+                  autocomplete="name"
+                  placeholder="Masukkan nama kamu"
+                  required
+                >
+
+                <!-- Email -->
+                <label for="contactEmail" data-i18n="formEmail">
+                  Email
+                </label>
+
+                <input
+                  type="email"
+                  id="contactEmail"
+                  name="email"
+                  maxlength="254"
+                  autocomplete="email"
+                  placeholder="Masukkan alamat email"
+                  required
+                >
+
+                <!-- Subjek -->
+                <label for="contactSubject" data-i18n="formSubject">
+                  Subjek
+                </label>
+
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  maxlength="150"
+                  placeholder="Masukkan subjek pesan"
+                  required
+                >
+
+                <!-- Pesan -->
+                <label for="contactMessage" data-i18n="formMessage">
+                  Pesan
+                </label>
+
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  maxlength="5000"
+                  placeholder="Tulis pesan kamu di sini..."
+                  required
+                ></textarea>
+
+                <!-- Tombol Kirim -->
+                <button
+                  class="button button-primary"
+                  type="submit"
+                  id="contactSubmit"
+                >
+                  <span data-i18n="sendEmail">Kirim Pesan</span>
+                  <span>↗</span>
+                </button>
+
+                <!-- Notifikasi -->
+                <p
+                  class="form-feedback"
+                  id="formFeedback"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section-wrap">
+      <a class="brand" href="#home">
+        <span class="brand-mark">J.</span>
+        <span>JHEVO MAHIJA</span>
+      </a>
+
+      <span>© <span id="year"></span> Jhevo Mahija.</span>
+      <span data-i18n="footerText">Dibuat dengan secangkir kopi.</span>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/translator.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
